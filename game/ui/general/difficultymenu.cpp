@@ -145,7 +145,7 @@ void DifficultyMenu::eventOccurred(Event *e)
 	}
 }
 
-void DifficultyMenu::update()
+void DifficultyMenu::update(const StageFrame &frame)
 {
 	difficultymenuform->update();
 	if (optionsform)

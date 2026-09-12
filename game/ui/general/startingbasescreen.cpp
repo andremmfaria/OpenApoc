@@ -147,7 +147,7 @@ class StartingBaseScreen : public Stage
 	void pause() override {}
 	void resume() override { leaving = false; }
 	void finish() override {}
-	void update() override { form->update(); }
+	void update(const StageFrame &frame) override { form->update(); }
 	void render() override { form->render(); }
 	bool isTransition() override { return false; }
 };
